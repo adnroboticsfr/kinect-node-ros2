@@ -50,8 +50,8 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 ```bash
 cd ~/ros2_ws/src
-git clone https://github.com/ADN-ROBOTICS-FR/kinect-node-ros2.git kinect_node_ros2
-# (remplace ADN-ROBOTICS-FR par ton nom d'utilisateur GitHub)
+git clone https://github.com/adnroboticsfr/kinect-node-ros2.git kinect_node_ros2
+
 cd ~/ros2_ws
 colcon build --packages-select kinect_node_ros2 --symlink-install
 source install/setup.bash
