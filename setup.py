@@ -1,6 +1,6 @@
 from setuptools import setup
 
-package_name = 'adnr2_kinect'
+package_name = 'kinect_node_ros2'
 
 setup(
     name=package_name,
@@ -19,7 +19,7 @@ setup(
     license='MIT',
     entry_points={
         'console_scripts': [
-            'kinect_node = adnr2_kinect.kinect_node:main',
+            'kinect_node = kinect_node_ros2.kinect_node:main',
         ],
     },
 )

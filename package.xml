@@ -1,12 +1,12 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>adnr2_kinect</name>
+  <name>kinect_node_ros2</name>
   <version>1.0.0</version>
   <description>
     ROS2 Foxy driver for the Xbox 360 Kinect (libfreenect) — publishes
     depth image, RGB image, and LaserScan from the horizontal mid-slice.
-    Designed for ADNR2 robot (Jetson Nano 4GB, Ubuntu 20.04).
+    Compatible with any ROS2 Foxy setup on Ubuntu 20.04 (tested on Jetson Nano 4GB).
   </description>
   <maintainer email="adnroboticsfr@gmail.com">ADN ROBOTICS FR</maintainer>
   <license>MIT</license>

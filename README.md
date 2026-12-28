@@ -1,4 +1,4 @@
-# adnr2_kinect — ROS2 Foxy driver for Xbox 360 Kinect
+# kinect-node-ros2 — ROS2 Foxy driver for Xbox 360 Kinect
 
 ROS2 Foxy driver for the **Xbox 360 Kinect** (libfreenect), running on **Jetson Nano 4GB** (Ubuntu 20.04, aarch64).
 
@@ -50,9 +50,10 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 ```bash
 cd ~/ros2_ws/src
-git clone https://github.com/ADN-ROBOTICS-FR/adnr2-kinect-node.git adnr2_kinect
+git clone https://github.com/ADN-ROBOTICS-FR/kinect-node-ros2.git kinect_node_ros2
+# (remplace ADN-ROBOTICS-FR par ton nom d'utilisateur GitHub)
 cd ~/ros2_ws
-colcon build --packages-select adnr2_kinect --symlink-install
+colcon build --packages-select kinect_node_ros2 --symlink-install
 source install/setup.bash
 ```
 
@@ -61,7 +62,7 @@ source install/setup.bash
 ## Usage
 
 ```bash
-ros2 run adnr2_kinect kinect_node
+ros2 run kinect_node_ros2 kinect_node
 ```
 
 ### Tilt control
