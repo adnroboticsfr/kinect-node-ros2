@@ -1,6 +1,6 @@
 # kinect-node-ros2 — ROS2 Foxy driver for Xbox 360 Kinect
 
-ROS2 Foxy driver for the **Xbox 360 Kinect** (libfreenect), running on **Jetson Nano 4GB** (Ubuntu 20.04, aarch64).
+ROS2 Foxy driver for the **Xbox 360 Kinect** (libfreenect) on Ubuntu 20.04. Compatible with any x86_64 or ARM64 machine (tested on Jetson Nano 4GB).
 
 Publishes:
 - `/kinect/depth/image_raw` — 16UC1 depth image in millimetres (640×480)
@@ -24,7 +24,7 @@ Subscribes:
 | Depth range | 0.45 m – 3.5 m |
 | Horizontal FOV | 57.8° |
 | LaserScan height | rows 232–248 (16 px median around vertical centre) |
-| Tested on | Jetson Nano 4GB, Ubuntu 20.04, ROS2 Foxy |
+| Tested on | Ubuntu 20.04, ROS2 Foxy (x86_64 + ARM64) |
 
 ---
 
